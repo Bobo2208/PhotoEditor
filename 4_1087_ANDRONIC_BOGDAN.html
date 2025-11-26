@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Editor Imagini</title>
+    <link rel="stylesheet" href=" 4_1087_ANDRONIC_BOGDAN.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="editor-container">
+        <div class="canvas-area" id="dropZone">
+          <div class="upload-prompt" id="uploadPrompt">
+            <p>Trage o imagine aici sau click pentru a încărca</p>
+            <input
+              type="file"
+              id="fileInput"
+              accept="image/*"
+              style="display: none"
+            />
+          </div>
+          <canvas id="imageCanvas"></canvas>
+        </div>
+
+        <div class="tools">
+          <div class="tool-section">
+            <h3>Dimensiune</h3>
+            <input type="number" id="widthInput" placeholder="Lățime" />
+            <input type="number" id="heightInput" placeholder="Înălțime" />
+            <button
+              id="scaleBtn"
+              title="Redimensionează imaginea păstrând proporțiile"
+            >
+              Scalează
+            </button>
+          </div>
+
+          <div class="tool-section">
+            <h3>Text</h3>
+            <input type="text" id="textInput" placeholder="Introdu textul" />
+            <input type="number" id="fontSizeInput" placeholder="Mărime font" />
+            <input
+              type="color"
+              id="textColorInput"
+              title="Alege culoarea textului"
+            />
+            <button id="addTextBtn" title="Adaugă text în poziția selectată">
+              Adaugă Text
+            </button>
+          </div>
+
+          <div class="tool-section">
+            <h3>Efecte</h3>
+            <button id="grayscaleBtn" title="Convertește în tonuri de gri">
+              Alb-Negru
+            </button>
+            <button id="sepiaBtn" title="Aplică efect sepia">Sepia</button>
+            <button id="invertBtn" title="Inversează culorile">
+              Inversare
+            </button>
+          </div>
+
+          <div class="tool-section">
+            <h3>Acțiuni</h3>
+            <button id="cropBtn" title="Decupează zona selectată">
+              Decupează
+            </button>
+            <button id="clearSelectionBtn" title="Șterge conținutul selecției">
+              Șterge Selecția
+            </button>
+            <button id="saveBtn" title="Salvează imaginea editată">
+              Salvează Imaginea
+            </button>
+          </div>
+
+          <canvas id="histogram"></canvas>
+        </div>
+      </div>
+    </div>
+    <script src=" 4_1087_ANDRONIC_BOGDAN.js"></script>
+  </body>
+</html>
